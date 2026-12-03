@@ -1,6 +1,6 @@
 # Canvas DS (Rocknix)
 
-**Canvas DS** is a dual screen adaptation of my favorite ES-DE theme Canvas-ES specifically targeting the Anbernic RG DS and RG DS Plus (added by Nelynes). 
+**Canvas DS** is a dual screen adaptation of my favorite ES-DE theme Canvas-ES specifically targeting the Anbernic RG DS and RG DS Plus (added by [nelynes](https://github.com/nelynes)). 
 
 I tried to adapt and extend as much functionality from the original theme as possible to look good on a dual screen setup while remaining faithful to the original theme's colors, art, icons and layout.
 
@@ -8,7 +8,7 @@ This project is built using [**Canvas (ES Version)**](https://github.com/Siddy21
 
 ### DISCLAIMER: This is an Anbernic RG-DS / RG-DS Plus exclusive theme for ROCKNIX only.
 
-RG DS Plus support was added by **Nelynes**, not the original theme creator. It's new, so if the UI looks stretched, cropped, or misaligned across the two screens on an RG DS Plus, please open an issue with what you're seeing.
+RG DS Plus support was added by [**nelynes**](https://github.com/nelynes), not the original theme creator. It's new, so if the UI looks stretched, cropped, or misaligned across the two screens on an RG DS Plus, please open an issue with what you're seeing.
 
 # Known Issues (that won't be fixed)
 1. Keyboard and horizontally longer popups are incorrectly sized.
@@ -186,6 +186,7 @@ Check them out along with further explanation on how to customize the theme [her
 **Code structure, file layouts, tips, and theme paths** were guided by the outlines from [Ant - ArtBookNext](https://github.com/anthonycaccese/art-book-next-es) as well as with the help and inspiration from [**dii-ess-aye**](https://github.com/beebono/dii-ess-aye) to achieve dual screen layout on RG-DS
 
 **Artwork was designed and created by the following artists and credit is provided to them.**
+- Support for RG DS Plus has been added thanks to [nelynes](https://github.com/nelynes)
 - Most of the dual screen layout has been inspired by the [dii-ess-aye](https://github.com/beebono/dii-ess-aye) theme created by [beebono](https://github.com/beebono)
 - [Zoidburg13](https://github.com/Zoidburg13) for their wonderful system icons.
 - A lot of the original artwork and layouts were designed and created by [fagnerpc](https://github.com/fagnerpc)
